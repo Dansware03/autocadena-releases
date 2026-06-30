@@ -2,6 +2,29 @@
 
 Todas las modificaciones notables en este proyecto serán documentadas en este archivo.
 
+## [2.1.4] - 2026-06-29
+
+## ✨ Novedades y Mejoras
+
+### 🔊 Calidad de Sonido Impecable (Cero Micro-cortes)
+Se elevó la prioridad del procesamiento de audio en el sistema de Windows. Ahora, cuando abras programas exigentes como navegadores de internet (Google Chrome, Firefox, etc.) o software de oficina, el sistema de audio de AutoCadena PRO no sufrirá de interrupciones, ruidos extraños o distorsiones de sonido.
+
+### 🔌 Soporte Mejorado para WASAPI y Conexión Automática Inteligente
+- **Prioridad WASAPI:** El selector de la configuración de audio ahora prioriza el sistema WASAPI por defecto para ofrecer la menor latencia y la mejor calidad posible.
+- **Tolerancia y Adaptación de Tarjeta de Sonido:** El sistema ahora detecta automáticamente la tasa de sonido nativa de tu computadora (sea de 44100 Hz, 48000 Hz, etc.) y se adapta a ella al instante. Si una configuración no es soportada por la tarjeta de sonido, el programa busca una alternativa compatible en segundo plano de manera inteligente para evitar quedarse en silencio.
+- **Soporte de Modo Exclusivo:** Añadida la opción para habilitar el "Modo Exclusivo" en WASAPI, ideal para emisoras de radio que dedican una tarjeta de sonido únicamente a este programa.
+
+### 🎨 Personalización y Marca Simplificada
+Hemos centralizado todos los textos, nombres, enlaces de soporte técnico y servidor web en un único lugar. Ahora es sumamente sencillo renombrar el software, cambiar los datos de la marca corporativa o apuntar a nuevos servidores web sin tener que modificar el código interno del sistema.
+
+## 🛠️ Correcciones de Errores
+
+- **Resolución de Conflictos Internos en Conexión Real:** Se corrigió un error interno que provocaba interrupciones en la transmisión de datos en tiempo real con la base de datos central bajo ciertas circunstancias.
+- **Mejoras en Reconexiones:** Se optimizó la lógica de reconexión tras cortes de internet largos para evitar saturar tu red o generar archivos de registro gigantescos.
+- **Organización de Archivos para Mayor Velocidad:** Se separaron los archivos del programa para que la versión instalada en la radio sea mucho más ligera y rápida, dejando los componentes de prueba aislados.
+
+---
+
 ## [2.0.0] - 2026-04-28
 
 ### 🚀 Función Principal: Mensajes Presidenciales (Alocuciones)
