@@ -2,6 +2,21 @@
 
 Todas las modificaciones notables en este proyecto serán documentadas en este archivo.
 
+## [2.1.5] - 2026-06-30
+
+## ✨ Novedades y Mejoras
+
+### 📡 Decodificación y Remuestreo Dinámico de Red (Cero Distorsiones)
+Hemos rediseñado el motor de streaming de red para que se sincronice en tiempo real con la tarjeta de sonido de tu computadora. 
+- Anteriormente, el flujo de red estaba configurado para decodificarse a una velocidad fija, lo que provocaba aceleraciones o distorsiones de tono ("voz de ardilla") en computadoras con tarjetas configuradas a 48000 Hz o frecuencias superiores.
+- Ahora, el motor de red consulta la configuración activa del sistema de sonido y le indica al decodificador (FFmpeg) procesar el flujo exactamente al mismo formato del sistema, eliminando cualquier diferencia de velocidad y garantizando un sonido 100% natural, claro y sin desfases.
+
+### 🖥️ Interfaz de Ajustes 100% Responsiva (Laptops y Pantallas Pequeñas)
+- Se ajustó el alto predeterminado de la ventana de configuración para encajar de manera óptima en pantallas de laptops y monitores con resoluciones de **1366x768** o inferiores, evitando que los botones de acción queden ocultos detrás de la barra de tareas de Windows.
+- Se implementó un contenedor deslizante inteligente en el panel de opciones. Si la pantalla es pequeña, el usuario podrá deslizar las opciones verticalmente con comodidad sin que la ventana o los botones de "Guardar" y "Cancelar" se salgan del marco de la pantalla.
+
+---
+
 ## [2.1.4] - 2026-06-29
 
 ## ✨ Novedades y Mejoras
